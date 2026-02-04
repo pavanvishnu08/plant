@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plant Zon - Bring Nature Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              plant: {
+                primary: '#2E7D32', // Leaf Green
+                dark: '#1B5E20',    // Forest Green
+                mint: '#A5D6A7',    // Mint Green
+                tint: '#E8F5E9',    // Aloe Green
+              },
+              floral: {
+                yellow: '#FBC02D', // Sunflower Yellow
+                coral: '#FF7043',  // Coral Bloom
+                lavender: '#CE93D8', // Lavender Mist
+                peach: '#FFCCBC',   // Peach Petal
+              },
+              earth: {
+                beige: '#F5F0E6', // Sand Beige (Main BG)
+                clay: '#EFE7DA',  // Clay Cream (Cards)
+                brown: '#5D4037', // Bark Brown (Headings)
+                stone: '#B0BEC5', // Stone Grey (Borders)
+              },
+              functional: {
+                success: '#66BB6A',
+                warning: '#FFA000',
+                error: '#D32F2F',
+                info: '#4FC3F7',
+              }
+            },
+            fontFamily: {
+              serif: ['"Playfair Display"', 'serif'],
+              sans: ['"Poppins"', 'sans-serif'],
+            },
+            backgroundImage: {
+              'gradient-jungle': 'linear-gradient(135deg, #2E7D32, #A5D6A7)',
+              'gradient-floral': 'linear-gradient(135deg, #FF7043, #FBC02D)',
+              'gradient-garden': 'linear-gradient(135deg, #E8F5E9, #F5F0E6)',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        font-family: 'Poppins', sans-serif;
+        background-color: #F5F0E6; /* Sand Beige */
+        color: #5D4037; /* Bark Brown */
+      }
+      h1, h2, h3, h4, h5, h6 {
+        font-family: 'Playfair Display', serif;
+        color: #5D4037;
+      }
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #E8F5E9; /* Aloe Green */
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #2E7D32; /* Leaf Green */
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #1B5E20; /* Forest Green */
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.13.0",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.39.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
